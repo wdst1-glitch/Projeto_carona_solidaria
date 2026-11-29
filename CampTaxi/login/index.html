@@ -3,29 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Login</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <main id="swup" class="transition-fade">
+
+
     <header>
-        <p id="titulo">Login</p>
+        <p class="nav-opcao">Login</p>
+        <img src="../Imagens%20e%20Videos/Carro.png" alt="Logo CampTaxi" id="logo-carro">
+        <p class="nav-opcao">Integrantes</p>
     </header>
 
-    <div id="caixa">
-        <label>
-            Email: <input type="text" placeholder="usuario@gmail.com" id="email">
-        </label>
-        <label>
-            Senha: <input type="password" placeholder="********" id="senha">
-        </label>
-        <button id="botao">Logar</button>
-    </div>
 
-    <div id="cadastro">
-        <p>Cadastre-se <a href="">aqui</a></p>
-    </div>
+        <div id="caixa">
+            <label>
+                Email:
+                <input type="text" placeholder="usuario@gmail.com" id="email">
+            </label>
 
-    <script src="./script.js"></script>
+            <label>
+                Senha:
+                <input type="password" placeholder="********" id="senha">
+            </label>
+
+            <div id="cadastro">
+                <a href="cadastro.html">Cadastre-se aqui</a>
+            </div>
+
+            <button id="botao">Logar</button>
+        </div>
+
+    </main>
+
+    <script src="https://unpkg.com/swup@4"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
