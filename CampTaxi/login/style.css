@@ -28,16 +28,13 @@ body {
 
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.25),rgba(0, 0, 0, 0.25)),
-        url("../Imagens%20e%20Videos/giphy.gif");
+        url("../../Imagens%20e%20Videos/giphy.gif");
 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
-
-
-
 
 header {
     width: min(650px, 92%);
@@ -335,14 +332,11 @@ body::after {
     }
 }
 
-@keyframes entradaLogin {
-    from {
-        opacity: 0;
-        transform: translateY(35px) scale(0.97);
-    }
+a.nav-opcao {
+    text-decoration: none;
+}
 
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
+a.nav-opcao:focus-visible {
+    outline: 3px solid var(--branco);
+    outline-offset: 2px;
 }
