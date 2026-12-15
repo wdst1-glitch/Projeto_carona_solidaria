@@ -1,4 +1,6 @@
 const path = require('path')
+const cors = require('cors');
+const dotenv = require('dotenv');
 const express = require('express')
 const sequelize = require('./database')
 const Usuario = require('./models/Usuario')
@@ -65,3 +67,20 @@ app.use((erro, req, res, next) => {
 sequelize.sync().then(() => {
     app.listen(3000, () => console.log('CampTaxi em http://localhost:3000'))
 })
+
+dotenv.config();
+
+const app = express();
+app.use(cors());
+app.use(express.json());
+
+// Rota inicial
+app.get('/', (req, res) => {
+    res.send('API Carona Solidária funcionando!');
+});
+
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+    console.log(`Servidor rodando na porta ${PORT}`);
+});
