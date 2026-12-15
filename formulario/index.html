@@ -3,34 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CampTaxi</title>
+    <title>CampTaxi - Cadastro</title>
+    <link rel="stylesheet" href="../CampTaxi/dashboard/style.css">
 </head>
 <body>
-    <form action="">
-        <label for="">
-            Nome <input type="text" name="nome">
-        </label>
-        <br>
-        <br>
-        <label for="">
-            idade <input type="number" name="idade">
-        </label>
-        <br>
-        <br>
-        <label for="">
-            Email <input type="email" name="email">
-        </label>
-        <br>
-        <br>
-        <label for="">
-            Telefone <input type="tel" name="telefone">
-        </label>
-        <br>
-        <br>
-        <label for="">
-            <input type="radio" name="tipo">Passageiro
-            <input type="radio" name="tipo">Motorista
-        </label>
-    </form>
+    <header>
+        <a class="nav-opcao" href="../CampTaxi/dashboard/index.html">Caronas</a>
+        <img src="../Imagens%20e%20Videos/Carro.png" alt="Logo CampTaxi" id="logo-carro">
+        <a class="nav-opcao" href="../CampTaxi/login/index.html">Login</a>
+    </header>
+
+    <main id="caixa">
+        <h1 id="pagina">Cadastro</h1>
+        <form id="form">
+            <label>Nome <input name="nome" required></label>
+            <label>Idade <input type="number" name="idade" min="1" required></label>
+            <label>Email <input type="email" name="email" required></label>
+            <label>Senha <input type="password" name="senha" minlength="6" required></label>
+            <label>Telefone <input type="tel" name="telefone" required></label>
+            <label>Tipo
+                <select name="tipo">
+                    <option>Passageiro</option>
+                    <option>Motorista</option>
+                </select>
+            </label>
+            <button id="botao">Salvar</button>
+        </form>
+    </main>
+    <script src="script.js"></script>
 </body>
 </html>
