@@ -417,3 +417,17 @@ a.nav-opcao:focus-visible {
     outline: 3px solid var(--laranja);
     outline-offset: 2px;
 }
+
+#form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#caixa select {
+    padding: 12px 14px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: var(--branco);
+    font: inherit;
+}
