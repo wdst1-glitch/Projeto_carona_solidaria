@@ -1,16 +1,13 @@
-const usuario = {
-    email: 'williandavist@gmail.com',
-    senha: '123456'
-}
-
-const botao = document.getElementById('botao')
-
-botao.addEventListener('click', function () {
-    const emailDigitado = document.getElementById('email').value
-    const senhaDigitada = document.getElementById('senha').value
-
-    if (emailDigitado === usuario.email && senhaDigitada === usuario.senha) {
-        window.location.href = "../dashboard/index.html"
-    } else
-        alert("Tem algo errado, mermão")
+document.getElementById('caixa').addEventListener('submit', async evento => {
+    evento.preventDefault()
+    const resposta = await fetch('/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            email: document.getElementById('email').value,
+            senha: document.getElementById('senha').value
+        })
+    })
+    if (!resposta.ok) return alert((await resposta.json()).erro)
+    window.location.href = '../dashboard/index.html'
 })
