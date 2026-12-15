@@ -1,4 +1,5 @@
 const path = require('path')
+const express = require('express')
 const sequelize = require('./database')
 const Usuario = require('./models/Usuario')
 const { conferir } = require('./senha')
