@@ -1,18 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CampTaxi</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header><img src="../Imagens%20e%20Videos/Carro.png" alt="Logo CampTaxi" id="logo-carro"></header>
-    <button>Adicionar</button>
-    <div>
-        <p>Nome</p>
-        <button>Editar</button>
-        <button>Deletar</button>
-    </div>
+
+    <header>
+        <a class="nav-opcao" href="index.html">Início</a>
+        <img src="../../Imagens%20e%20Videos/Carro.png" alt="Logo CampTaxi" id="logo-carro">
+        <a class="nav-opcao" href="../login/index.html">Sair</a>
+    </header>
+
+    <main id="caixa">
+        <div class="topo">
+            <h1>Caronas</h1>
+            <button type="button" id="botao">Adicionar</button>
+        </div>
+
+        <ul class="lista">
+            <li class="item">
+                <p>Nome</p>
+                <button type="button" class="btn">Editar</button>
+                <button type="button" class="btn perigo">Deletar</button>
+            </li>
+        </ul>
+    </main>
+
 </body>
 </html>
